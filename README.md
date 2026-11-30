@@ -238,6 +238,7 @@ All directories are listed **alphabetically** for simple browsing and maintenanc
 | **ToolScout** | [toolscout.ai](https://toolscout.ai) |
 | **ToolsFine** | [toolsfine.com](https://toolsfine.com) |
 | **Tools Hub AI** | [toolshubai.com](https://toolshubai.com) |
+| **ToolsChart** | [toolschart.com](https://toolschart.com) |
 | **Tools Nocode** | [toolsnocode.com](https://www.toolsnocode.com) |
 | **Toolspedia** | [toolspedia.io](https://www.toolspedia.io) |
 | **Tool Board** | [toolboard.org](https://toolboard.org) |
