@@ -241,6 +241,7 @@ All directories are listed **alphabetically** for simple browsing and maintenanc
 | **Tools Nocode** | [toolsnocode.com](https://www.toolsnocode.com) |
 | **Toolspedia** | [toolspedia.io](https://www.toolspedia.io) |
 | **Tool Board** | [toolboard.org](https://toolboard.org) |
+| **ToolWorthy** | [toolworthy.ai](https://www.toolworthy.ai/) |
 | **TopAI.tools** | [topai.tools](https://topai.tools) |
 | **Top AI Tools Hub** | [topaitoolshub.com](https://www.topaitoolshub.com) |
 | **Top Tools** | [toptools.ai](https://www.toptools.ai) |
