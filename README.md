@@ -63,6 +63,7 @@ All directories are listed **alphabetically** for simple browsing and maintenanc
 | **ainave** | [ainave.com](https://www.ainave.com) |
 | **AI Parabellum** | [aiparabellum.com](https://aiparabellum.com) |
 | **AI Pulse** | [aipulse.fyi](https://www.aipulse.fyi) |
+| **AIPulses** | [aipulses.pro](https://aipulses.pro) |
 | **AI Respo** | [airespo.com](https://airespo.com) |
 | **AISuperSmart** | [aisupersmart.com](https://www.aisupersmart.com) |
 | **AI Tool Board** | [aitoolboard.com](https://aitoolboard.com) |
