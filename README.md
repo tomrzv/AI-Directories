@@ -92,6 +92,7 @@ All directories are listed **alphabetically** for simple browsing and maintenanc
 | **AI Dude Info** | [aiwizard.ai](https://www.aiwizard.ai) |
 | **AIX Collection** | [aixcollection.com](https://aixcollection.com) |
 | **Aixploria** | [aixploria.com](https://www.aixploria.com) |
+| **AllAITools** | [allaitools.app](https://allaitools.app) |
 | **AllStartups Info** | [allstartups.info](https://www.allstartups.info) |
 | **All The AI Tools** | [alltheaitools.com](https://alltheaitools.com) |
 | **All Top Startups** | [alltopstartups.com](https://alltopstartups.com) |
