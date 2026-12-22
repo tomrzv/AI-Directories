@@ -227,6 +227,7 @@ All directories are listed **alphabetically** for simple browsing and maintenanc
 | **Toolb** | [toolb.dev](https://toolb.dev) |
 | **Tool Directory** | [tooldirectory.ai](https://tooldirectory.ai) |
 | **ToolDirs** | [tooldirs.com](https://tooldirs.com) |
+| **Tool Index** | [toolindex.net](https://toolindex.net) |
 | **Toolify.ai** | [toolify.ai](https://www.toolify.ai) |
 | **Toolio AI** | [toolio.ai](https://toolio.ai) |
 | **Toolkitly** | [toolkitly.com](https://www.toolkitly.com) |
