@@ -250,6 +250,7 @@ All directories are listed **alphabetically** for simple browsing and maintenanc
 | **What the AI** | [whattheai.tech](https://whattheai.tech) |
 | **Woi AI** | [woy.ai](https://woy.ai) |
 | **Yet Another AI Tool Directory** | [yaatd.com](https://yaatd.com) |
+| **Stepthrough** | [ynteractive.com](https://ynteractive.com/content/ai-tools) |
 | **Zen99** | [zen99.co](https://zen99.co) |
 
 ## Why this repo is useful
