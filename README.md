@@ -56,6 +56,7 @@ All directories are listed **alphabetically** for simple browsing and maintenanc
 | **AI Hubs** | [aihubs.ai](https://aihubs.ai) |
 | **AI Hunt List** | [aihuntlist.com](https://aihuntlist.com) |
 | **AI Hustle** | [aihustle.tools](https://aihustle.tools) |
+| **AI Jet** | [aijet.cc](https://aijet.cc) |
 | **AI Journey** | [aijourney.so](https://aijourney.so) |
 | **AI Lib** | [ailib.ru](https://ailib.ru) |
 | **AI Marketing** | [aimarketing.directory](https://aimarketing.directory) |
