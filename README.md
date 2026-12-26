@@ -173,6 +173,7 @@ All directories are listed **alphabetically** for simple browsing and maintenanc
 | **Look AI Tools** | [lookaitools.com](https://lookaitools.com) |
 | **MadGenius** | [madgenius.co](https://madgenius.co) |
 | **Makerlist.io** | [makerlist.io](https://makerlist.io) |
+| **MCPMails Open Directory** | [mcpmails.com/directory](https://mcpmails.com/directory) |
 | **MicroLaunch** | [microlaunch.net](https://microlaunch.net) |
 | **Most Popular AI Tools** | [mostpopularaitools.com](https://mostpopularaitools.com) |
 | **Navfolders.com** | [navfolders.com](https://navfolders.com) |
