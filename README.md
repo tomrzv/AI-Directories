@@ -188,6 +188,7 @@ All directories are listed **alphabetically** for simple browsing and maintenanc
 | **Post Make** | [postmake.io](https://postmake.io) |
 | **PoweredbyAI** | [poweredbyai.app](https://poweredbyai.app) |
 | **Product Hunt** | [producthunt.com](https://www.producthunt.com) |
+| **RankInPublic** | [rankinpublic.xyz](https://rankinpublic.xyz) (DR 55 · Keyless Agent API `/api/agent/submit` & Remote MCP `/api/mcp`) |
 | **Productivity Tools** | [productivity.directory](https://productivity.directory) |
 | **R-AI Dev** | [r-ai.dev](https://r-ai.dev) |
 | **Resource fyi** | [resource.fyi](https://resource.fyi) |
