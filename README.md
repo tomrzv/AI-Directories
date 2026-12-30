@@ -39,6 +39,7 @@ All directories are listed **alphabetically** for simple browsing and maintenanc
 |---|---|
 | **1000 Tools** | [1000.tools](https://1000.tools) |
 | **AgentHunter** | [agenthunter.io](https://www.agenthunter.io) |
+| **Agent Index** | [aiagentindex.com](https://aiagentindex.com) |
 | **AI Agents Base** | [aiagentsbase.com](https://aiagentsbase.com) |
 | **AI Agents Directory** | [aiagentsdirectory.com](https://aiagentsdirectory.com) |
 | **AI Agents List** | [aiagentslist.com](https://aiagentslist.com) |
