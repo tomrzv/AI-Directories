@@ -100,6 +100,7 @@ All directories are listed **alphabetically** for simple browsing and maintenanc
 | **Alternatives.co** | [alternatives.co](https://alternatives.co) |
 | **AlternativeTo** | [alternativeto.net](https://alternativeto.net) |
 | **AlterOpen** | [alteropen.com](https://alteropen.com) |
+| **Altworthy** | [altworthy.com](https://altworthy.com) |
 | **Ankore** | [ankore.io](https://ankore.io) |
 | **Anyfp** | [anyfp.com](https://anyfp.com) |
 | **Apps and Websites** | [appsandwebsites.com](https://appsandwebsites.com) |
