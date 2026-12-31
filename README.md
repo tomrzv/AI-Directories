@@ -169,6 +169,7 @@ All directories are listed **alphabetically** for simple browsing and maintenanc
 | **Launching Next** | [launchingnext.com](https://www.launchingnext.com) |
 | **Launch Vault** | [launchvault.dev](https://www.launchvault.dev) |
 | **LineZine AI Tool Directory** | [linezine.com](https://linezine.com) |
+| **Lister** | [lister.ai](https://www.lister.ai) |
 | **ListYourTool** | [listyourtool.com](https://www.listyourtool.com) |
 | **Look AI Tools** | [lookaitools.com](https://lookaitools.com) |
 | **MadGenius** | [madgenius.co](https://madgenius.co) |
